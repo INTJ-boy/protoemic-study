@@ -1,4 +1,4 @@
-"Proteomics banner" (assets/og-image.png)
+![Proteomics banner](assets/og-image.png)
 
 Proteomics 🧬
 
